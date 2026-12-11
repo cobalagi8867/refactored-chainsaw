@@ -1,0 +1,84 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 250" width="250" height="250">
+	<defs>
+		<clipPath clipPathUnits="userSpaceOnUse" id="cp1">
+			<path d="m125 240.79c-64.03 0-115.79-51.76-115.79-115.79 0-64.03 51.76-115.79 115.79-115.79 64.03 0 115.79 51.76 115.79 115.79 0 64.03-51.76 115.79-115.79 115.79z"/>
+		</clipPath>
+		<linearGradient id="g1" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(69.079,-40.263,25.492,43.736,37.237,98.684)">
+			<stop offset="0" stop-color="#a52714" stop-opacity=".6"/>
+			<stop offset=".7" stop-color="#a52714" stop-opacity="0"/>
+		</linearGradient>
+		<linearGradient id="g2" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-76.842,-45,37.119,-63.384,144.605,216.447)">
+			<stop offset="0" stop-color="#055524" stop-opacity=".4"/>
+			<stop offset=".3" stop-color="#055524" stop-opacity="0"/>
+		</linearGradient>
+		<linearGradient id="g3" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(19.342,84.605,-69.265,15.835,160.395,65.526)">
+			<stop offset="0" stop-color="#ea6100" stop-opacity=".3"/>
+			<stop offset=".7" stop-color="#ea6100" stop-opacity="0"/>
+		</linearGradient>
+		<radialGradient id="g4" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(110.658,0,0,110.658,120,72.368)">
+			<stop offset="0" stop-color="#3e2723" stop-opacity=".2"/>
+			<stop offset="1" stop-color="#3e2723" stop-opacity="0"/>
+		</radialGradient>
+		<radialGradient id="g5" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(102.632,0,0,102.632,27.5,62.5)">
+			<stop offset="0" stop-color="#3e2723" stop-opacity=".2"/>
+			<stop offset="1" stop-color="#3e2723" stop-opacity="0"/>
+		</radialGradient>
+		<radialGradient id="g6" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(115.658,0,0,115.658,124.737,125.132)">
+			<stop offset="0" stop-color="#263238" stop-opacity=".2"/>
+			<stop offset="1" stop-color="#263238" stop-opacity="0"/>
+		</radialGradient>
+		<radialGradient id="g7" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(232.632,0,0,232.632,43.816,40.789)">
+			<stop offset="0" stop-color="#ffffff" stop-opacity=".1"/>
+			<stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+		</radialGradient>
+	</defs>
+	<style>
+		.s0 { fill: #db4437 } 
+		.s1 { fill: url(#g1) } 
+		.s2 { fill: #0f9d58 } 
+		.s3 { fill: url(#g2) } 
+		.s4 { fill: #ffcd40 } 
+		.s5 { fill: url(#g3) } 
+		.s6 { fill: #3e2723 } 
+		.s7 { fill: #263238 } 
+		.s8 { fill: none } 
+		.s9 { fill: url(#g4) } 
+		.s10 { fill: url(#g5) } 
+		.s11 { fill: url(#g6) } 
+		.s12 { fill: #f1f1f1 } 
+		.s13 { fill: #4285f4 } 
+		.s14 { fill: url(#g7) } 
+		.s15 { fill: #ffffff } 
+	</style>
+	<g id="Clip-Path" clip-path="url(#cp1)">
+		<g>
+			<path id="c" class="s0" d="m27.63 9.21v142.11h51.84l45.53-78.95h115.79v-63.16z"/>
+			<path id="c" class="s1" d="m27.63 9.21v142.11h51.84l45.53-78.95h115.79v-63.16z"/>
+			<path id="e" class="s2" d="m9.21 240.79h110.26l51.32-51.32v-38.15h-91.58l-70-120.4z"/>
+			<path id="e" class="s3" d="m9.21 240.79h110.26l51.32-51.32v-38.15h-91.58l-70-120.4z"/>
+			<path id="g" class="s4" d="m125 72.37l45.53 78.95-50.79 89.47h121.05v-168.42z"/>
+			<path id="g" class="s5" d="m125 72.37l45.53 78.95-50.79 89.47h121.05v-168.42z"/>
+			<g style="opacity: .1">
+				<path class="s6" d="m80.66 150.92l-53.03-88.55 51.32 89.21z"/>
+				<path class="s7" d="m169.47 153.03l-1.05-0.53-49.08 88.16 50.4-88.16z"/>
+			</g>
+			<path id="e" class="s8" d="m9.21 240.79h110.26l51.32-51.32v-38.15h-91.58l-70-120.4z"/>
+			<path id="g" class="s8" d="m125 72.37l45.53 78.95-50.79 89.47h121.05v-168.42z"/>
+			<path id="c" class="s8" d="m27.63 9.21v142.11h51.84l45.53-78.95h115.79v-63.16z"/>
+			<path class="s9" d="m125 72.37v27.63l103.16-27.63z"/>
+			<path class="s10" d="m27.63 62.5l75.26 75.26-23.42 13.56z"/>
+			<path class="s11" d="m119.47 240.79l27.64-103.03 23.42 13.56z"/>
+			<path fill-rule="evenodd" class="s12" d="m125 177.63c-29.11 0-52.63-23.52-52.63-52.63 0-29.11 23.52-52.63 52.63-52.63 29.11 0 52.63 23.52 52.63 52.63 0 29.11-23.52 52.63-52.63 52.63z"/>
+			<path fill-rule="evenodd" class="s13" d="m125 167.11c-23.28 0-42.11-18.83-42.11-42.11 0-23.28 18.83-42.11 42.11-42.11 23.28 0 42.11 18.83 42.11 42.11 0 23.28-18.83 42.11-42.11 42.11z"/>
+			<path fill-rule="evenodd" class="s14" d="m125 240.79c-64.03 0-115.79-51.76-115.79-115.79 0-64.03 51.76-115.79 115.79-115.79 64.03 0 115.79 51.76 115.79 115.79 0 64.03-51.76 115.79-115.79 115.79z"/>
+			<g style="opacity: .1">
+				<path class="s15" d="m170.53 151.32c-4.63 7.97-11.27 14.59-19.26 19.19-7.99 4.61-17.05 7.03-26.27 7.03-9.22 0-18.28-2.42-26.27-7.03-7.99-4.6-14.63-11.22-19.26-19.19l-70.26-119.08 70.26 120.39c4.63 7.98 11.27 14.6 19.26 19.2 7.99 4.6 17.05 7.02 26.27 7.02 9.22 0 18.28-2.42 26.27-7.02 7.99-4.6 14.63-11.22 19.26-19.2z"/>
+				<path class="s6" d="m126.32 72.37h-0.66c13.96 0 27.34 5.54 37.21 15.41 9.87 9.87 15.42 23.26 15.42 37.22 0 13.96-5.55 27.35-15.42 37.22-9.87 9.87-23.25 15.41-37.21 15.41h0.66c28.94 0 52.63-23.68 52.63-52.63 0-28.95-23.69-52.63-52.63-52.63zm-1.32 167.1c15.15 0 30.15-2.97 44.16-8.75 14-5.77 26.74-14.24 37.48-24.93 10.75-10.68 19.29-23.37 25.15-37.34 5.85-13.97 8.91-28.96 9-44.11v0.66c0 30.71-12.2 60.16-33.91 81.88-21.72 21.71-51.17 33.91-81.88 33.91-30.71 0-60.16-12.2-81.88-33.91-21.71-21.72-33.91-51.17-33.91-81.88v-0.66c0.09 15.15 3.15 30.14 9 44.11 5.86 13.97 14.4 26.66 25.15 37.34 10.74 10.69 23.48 19.16 37.48 24.93 14.01 5.78 29.01 8.75 44.16 8.75z"/>
+				<g style="opacity: .2">
+					<path class="s15" d="m171.05 153.03q2.76-4.73 4.46-9.93 1.71-5.21 2.29-10.65 0.57-5.44 0-10.88-0.57-5.45-2.27-10.65 1.53 5.03 1.98 10.27 0.46 5.24-0.19 10.46-0.64 5.22-2.36 10.19-1.72 4.97-4.43 9.48l-49.48 89.47 50.27-87.5zm-46.06-142.5c15.15 0 30.16 2.97 44.16 8.75 14.01 5.78 26.74 14.25 37.49 24.93 10.74 10.68 19.28 23.37 25.14 37.34 5.86 13.97 8.92 28.96 9 44.11v-0.66c0-30.71-12.2-60.16-33.91-81.87-21.72-21.72-51.17-33.92-81.88-33.92-30.71 0-60.16 12.2-81.87 33.92-21.72 21.71-33.92 51.16-33.92 81.87v0.66c0.09-15.15 3.15-30.14 9.01-44.11 5.85-13.97 14.4-26.66 25.14-37.34 10.74-10.68 23.48-19.15 37.48-24.93 14.01-5.78 29.01-8.75 44.16-8.75z"/>
+					<path class="s6" d="m125 71.05c-28.95 0-52.63 23.69-52.63 52.63v1.32c0-28.95 23.68-52.63 52.63-52.63h115.79v-1.32z"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>
